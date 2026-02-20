@@ -8,7 +8,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
   <body>
-    <section class="container mx-auto">
+    <header class="container mx-auto">
       <h2
         class="font-bold text-green-700 py-5 md:text-6xl text-4xl md:px-0 px-4 mb-5"
       >
@@ -31,7 +31,65 @@
           </p>
         </div>
       </div>
-    </section>
+    </header>
+    <main class="container mx-auto">
+      <!-- All button -->
+      <section class="md:px-0 px-4">
+        <div class="mt-5 space-x-5">
+          <button
+            class="bg-black rounded-lg px-3 text-white py-2 font-semibold cursor-pointer"
+          >
+            All
+          </button>
+          <button
+            class="bg-gray-400 rounded-lg px-3 text-black py-2 font-semibold cursor-pointer"
+          >
+            Thriving
+          </button>
+          <button
+            class="bg-gray-400 rounded-lg px-3 text-black py-2 font-semibold cursor-pointer"
+          >
+            Struggling
+          </button>
+        </div>
+      </section>
+      <!-- Plant name section -->
+      <section class="pt-30 md:px-0 px-4">
+        <div class="flex justify-between">
+          <div>
+            <h2 class="text-2xl">Plant name 1</h2>
+            <p class="text-[#808080]">Latin Name</p>
+          </div>
+          <button
+            class="border-2 border-red-400 bg-red-200 reounded-lg md:px-4 px-2 cursor-pointer text-red-700 font-semibold"
+          >
+            Delete
+          </button>
+        </div>
+        <p class="inline-block bg-gray-200 px-2 rounded-lg py-1 mt-4">
+          Bring Indicate
+        </p>
+        <p class="inline-block bg-gray-200 px-2 rounded-lg py-1 ml-4">Weekly</p>
+        <p
+          class="border-1 border-gray-400 lg:w-1/12 w-4/12 text-center mt-4 py-1 rounded-lg text-[#808080]"
+        >
+          No Applicable
+        </p>
+        <p class="mt-4 text-[#808080]">New leaf unfurling by the east window</p>
+        <div class="mt-4 space-x-5">
+          <button
+            class="border-1 border-green-500 text-green-500 p-2 cursor-pointer"
+          >
+            Thriving
+          </button>
+          <button
+            class="border-1 border-red-500 text-red-500 p-2 cursor-pointer"
+          >
+            Struggling
+          </button>
+        </div>
+      </section>
+    </main>
     <script src="script.js"></script>
   </body>
 </html>
