@@ -110,7 +110,7 @@ const renderThrive = () => {
               Weekly
             </p>
             <p
-              class="status border-1 border-gray-400 lg:w-1/12 w-5/12 text-center mt-4 py-1 rounded-lg text-[#808080]"
+              class="status border-1 border-gray-400 lg:w-5/12 w-5/12 text-center mt-4 py-1 rounded-lg text-[#808080]"
             >
              ${thrive.status}
             </p>
@@ -163,7 +163,7 @@ const renderStruggle = () => {
               ${struggle.water}
             </p>
             <p
-              class="status border-1 border-gray-400 lg:w-1/12 w-5/12 text-center mt-4 py-1 rounded-lg text-[#808080]"
+              class="status border-1 border-gray-400 lg:w-5/12 w-5/12 text-center mt-4 py-1 rounded-lg text-[#808080]"
             >
              ${struggle.status}
             </p>
