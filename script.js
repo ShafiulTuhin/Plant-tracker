@@ -39,7 +39,7 @@ mainContainer.addEventListener("click", (e) => {
     );
 
     if (!plantExist) thrivingList.push(cardInfo);
-    console.log(thrivingList);
+    // console.log(thrivingList);
     // Remove the item from strugglingList
     strugglingList = strugglingList.filter(
       (item) => item.plantName !== cardInfo.plantName,
@@ -74,7 +74,7 @@ mainContainer.addEventListener("click", (e) => {
     );
     // pushing items into the array
     if (!plantExist) strugglingList.push(cardInfo);
-    console.log(strugglingList);
+    // console.log(strugglingList);
     // Remove the item from thrivingList
     thrivingList = thrivingList.filter(
       (item) => item.plantName !== cardInfo.plantName,
@@ -93,7 +93,7 @@ const cardContainer = document.getElementById("cardContainer");
 const renderThrive = () => {
   cardContainer.innerHTML = "";
   for (let thrive of thrivingList) {
-    console.log(thrive);
+    // console.log(thrive);
 
     const thriveCard = document.createElement("div");
     thriveCard.classList =
@@ -146,7 +146,7 @@ const renderThrive = () => {
 const renderStruggle = () => {
   cardContainer.innerHTML = "";
   for (let struggle of strugglingList) {
-    console.log(struggle);
+    // console.log(struggle);
 
     const struggleCard = document.createElement("div");
     struggleCard.classList =
