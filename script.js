@@ -1,8 +1,13 @@
 //Get all cards section
 const allCards = document.getElementById("allCards");
 //Item store for thrive and struggle elements
+let allPlantList = [
+  { plantName: "Rose", status: "None" },
+  { plantName: "Lily", status: "None" },
+];
 let thrivingList = [];
 let strugglingList = [];
+let currentStatus = "all";
 
 //function for count
 calculateCount();
@@ -40,7 +45,10 @@ mainContainer.addEventListener("click", (e) => {
       (item) => item.plantName !== cardInfo.plantName,
     );
     calculateCount();
-    renderThrive();
+    // rendering depend on changing status
+    if (currentStatus == "strugglingBtn") {
+      renderStruggle();
+    }
   } else if (e.target.classList.contains("struggling-add-btn")) {
     const parent = e.target.parentNode.parentNode;
     //Getting data from Item
@@ -73,7 +81,10 @@ mainContainer.addEventListener("click", (e) => {
     );
 
     calculateCount();
-    renderStruggle();
+    // rendering depend on changing status
+    if (currentStatus == "thrivingBtn") {
+      renderThrive();
+    }
   }
 });
 
@@ -146,10 +157,10 @@ const renderStruggle = () => {
             <h2 class="plant-name text-2xl">${struggle.plantName}</h2>
             <p class="latin-name text-[#808080]">${struggle.latinName}</p>
             <p class="light inline-block bg-gray-200 px-2 rounded-lg py-1 mt-4">
-              Bring Indicate
+             ${struggle.light}
             </p>
             <p class="water inline-block bg-gray-200 px-2 rounded-lg py-1 ml-4">
-              Weekly
+              ${struggle.water}
             </p>
             <p
               class="status border-1 border-gray-400 lg:w-1/12 w-5/12 text-center mt-4 py-1 rounded-lg text-[#808080]"
@@ -157,7 +168,7 @@ const renderStruggle = () => {
              ${struggle.status}
             </p>
             <p class="notes mt-4 text-[#808080]">
-              New leaf unfurling by the east window
+             ${struggle.notes}
             </p>
             <div class="mt-4 space-x-5">
               <button

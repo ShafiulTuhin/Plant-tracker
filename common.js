@@ -9,6 +9,8 @@ const toggleBtn = (id) => {
   selected.classList.remove("bg-gray-400", "text-black");
   selected.classList.add("bg-black", "text-white");
 
+  currentStatus = id;
+
   if (id == "thrivingBtn") {
     cardContainer.classList.remove("hidden");
     allCards.classList.add("hidden");
